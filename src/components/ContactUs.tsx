@@ -5,7 +5,7 @@ import ContactForm from "./ContactForm";
 
 const ContactUs = () => {
   const instaLink =
-    "https://www.instagram.com/nagpurs_perfect_weddingplanner?igsh=MXR0aGduMXM0ZzhicQ== ";
+    "https://www.instagram.com/_ankit__anand___?igsh=MW9qZHlmZnMxcW9y";
   const googleLink = "https://g.co/kgs/TuRshJ";
 
   return (
@@ -52,7 +52,7 @@ const ContactUs = () => {
                 </div>
                 <div>
                   <h3 className="text-[#1F2937]">Email</h3>
-                  <p>theperfectplanner14@gmail.com</p>
+                  <p>anandankit365@gmail.com</p>
                 </div>
               </div>
               {/* PHONE */}
@@ -67,7 +67,7 @@ const ContactUs = () => {
                 </div>
                 <div>
                   <h3 className="text-[#1F2937]">Phone</h3>
-                  <p>+91 9665510693, 7720076200</p>
+                  <p>+91 7489987282, 8349132468</p>
                 </div>
               </div>
             </div>
@@ -85,11 +85,11 @@ const ContactUs = () => {
                 <div>
                   <h3 className="text-[#1F2937]">Office</h3>
                   <p>
-                    52, Naik nagar,
+                    Shop No. 52, First Floor,
                     <br />
-                    Gurukrupa housing society,
+                    Mahalaxmi Shopping Complex,
                     <br />
-                    Manewada ring road, Nagpur - 440027
+                    DDU Colony, Raipur - 492010
                   </p>
                 </div>
               </div>
@@ -137,7 +137,7 @@ const ContactUs = () => {
               {/* WHATSAPP */}
               <motion.div
                 onClick={() =>
-                  window.open("https://wa.me/919665510693/", "_blank")
+                  window.open("https://wa.me/917489987282/", "_blank")
                 }
                 className="bg-[#ea5285] shadow-lg shadow-gray-400 h-[32px] w-[32px] md:h-[64px] md:w-[64px] flex items-center justify-center rounded-full"
                 whileHover={{ scale: 1.05 }}

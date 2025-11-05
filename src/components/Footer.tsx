@@ -78,16 +78,17 @@ const Footer = () => {
             </h4>
             <address className="not-italic space-y-2 text-gray-300">
               <p>
-                <i className="fas fa-map-marker-alt mr-2"></i>52, Naik nagar,
-                Gurukrupa housing society, Manewada ring road, Nagpur - 440027
+                <i className="fas fa-map-marker-alt mr-2"></i>Shop No. 52, First Floor,
+                 Mahalaxmi Shopping Complex, DDU Colony, Raipur - 492010
+                 (Dummy Address)
               </p>
               <p>
                 <i className="fas fa-phone mr-2"></i>{" "}
                 <a
-                  href="tel:+919876543210"
+                  href="tel:+917489987282"
                   className="hover:text-pink-300 transition-colors"
                 >
-                  +91 9665510693, +91 7720076200
+                  +91 7489987282, +91 8349132468
                 </a>
               </p>
               <p>
@@ -96,7 +97,7 @@ const Footer = () => {
                   href="mailto:info@dreamweavers.com"
                   className="hover:text-pink-300 transition-colors"
                 >
-                  theperfectplanner14@gmail.com
+                  anandankit365@gmail.com
                 </a>
               </p>
             </address>
