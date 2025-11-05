@@ -5,4 +5,3 @@ User-agent: *
 Allow: /
 
 # Sitemap location for crawlers to find all your pages
-Sitemap: https://perfecteventandweddingplanner.in/sitemap.xml

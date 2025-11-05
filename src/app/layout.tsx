@@ -24,61 +24,57 @@ const cormorantGaramond = localFont({
 
 export const metadata: Metadata = {
   title:
-    "PerfectEvent & Weddings | Best Wedding Planners in Nagpur | Maharashtra",
+    "PerfectEvent & Weddings | Best Wedding Planners in Raipur | Chhattisgarh",
   description:
-    "Nagpur's top-rated wedding planning agency specializing in luxury Indian weddings. Full-service event management for stress-free celebrations. Get free consultation today!",
+    "Raipur's top-rated wedding planning agency specializing in luxury Indian weddings. Full-service event management for stress-free celebrations. Get free consultation today!",
   keywords: [
-    "best wedding planner in Nagpur",
-    "luxury wedding planners Maharashtra",
-    "affordable wedding organizers Nagpur",
-    "corporate event management Nagpur",
+    "best wedding planner in Raipur",
+    "luxury wedding planners Chhattisgarh",
+    "affordable wedding organizers Raipur",
+    "corporate event management Raipur",
     "destination wedding planners India",
-    "Nagpur wedding decorators",
-    "Maharashtra wedding coordinators",
-    "pre-wedding shoot locations Nagpur",
-    "wedding venue booking Nagpur",
-    "bridal makeup artists Nagpur",
-    "wedding catering services Nagpur",
+    "Raipur wedding decorators",
+    "Chhattisgarh wedding coordinators",
+    "pre-wedding shoot locations Raipur",
+    "wedding venue booking Raipur",
+    "bridal makeup artists Raipur",
+    "wedding catering services Raipur",
   ].join(", "),
   authors: [
     {
       name: "PerfectEvent & Weddings",
-      url: "https://perfecteventandweddingplanner.in",
     },
   ],
   creator: "PerfectEvent & Weddings",
   publisher: "PerfectEvent & Weddings",
   robots: "index, follow",
   alternates: {
-    canonical: "https://perfecteventandweddingplanner.in",
   },
-  metadataBase: new URL("https://perfecteventandweddingplanner.in"),
   openGraph: {
-    title: "PerfectEvent & Weddings | Luxury Wedding Planner in Nagpur",
+    title: "PerfectEvent & Weddings | Luxury Wedding Planner in Raipur",
     description:
-      "Nagpur's premier wedding planning agency creating unforgettable celebrations with complete event management services.",
-    url: "https://perfecteventandweddingplanner.in",
+      "Raipur's premier wedding planning agency creating unforgettable celebrations with complete event management services.",
     siteName: "PerfectEvent & Weddings",
     images: [
       {
         url: "/images/og-image-wedding.jpg",
         width: 1200,
         height: 630,
-        alt: "Luxury wedding by PerfectEvent & Weddings in Nagpur",
+        alt: "Luxury wedding by PerfectEvent & Weddings in Raipur",
       },
     ],
     locale: "en_IN",
     type: "website",
-    emails: ["theperfectplanner14@gmail.com"],
-    phoneNumbers: ["+919665510693"],
+    emails: ["anandankit365@gmail.com"],
+    phoneNumbers: ["+91 7489987282"]
   },
   twitter: {
     card: "summary_large_image",
-    title: "PerfectEvent & Weddings | Nagpur's Wedding Experts",
+    title: "PerfectEvent & Weddings | Raipur's Wedding Experts",
     description:
-      "Creating magical weddings in Nagpur with complete planning and coordination services.",
+      "Creating magical weddings in Raipur with complete planning and coordination services.",
     images: ["/images/og-image-wedding.jpg"],
-    creator: "@PerfectEventNagpur",
+    creator: "@PerfectEventRaipur",
   },
 };
 
@@ -112,7 +108,7 @@ export default function RootLayout({
         <meta name="geo.position" content="21.149813;79.082056" />
         <meta name="ICBM" content="21.149813, 79.0808205682" />
         <link rel="icon" href="/favicon.ico" sizes="any" />
-        <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+        <link rel="apple-touch-icon" href="apple-touch-icon.png"></link>
         <link rel="manifest" href="/site.webmanifest" />
       </head>
       <body className={`${fontVariables} antialiased`}>
